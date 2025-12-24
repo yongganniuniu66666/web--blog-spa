@@ -1,0 +1,114 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "React Hooks 深度解析",
+      "summary": "详细介绍 React Hooks 的工作原理和最佳实践",
+      "content": "# React Hooks 深度解析\n\n## 什么是 Hooks?\n\n```javascript\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  return (\n    <div>\n      <p>Count: {count}</p>\n      <button onClick={() => setCount(count + 1)}>Increment</button>\n    </div>\n  );\n}\n```\n\n## 常用 Hooks\n\n- useState\n- useEffect\n- useContext\n- useReducer\n\n## 最佳实践\n\n1. 只在顶层调用 Hooks\n2. 只在函数组件中调用 Hooks\n3. 使用 ESLint 插件检查 Hooks 规则\n",
+      "author": "刘佳欣",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Hooks"
+      ],
+      "views": 125,
+      "createdAt": "2024-12-15T10:00:00Z",
+      "updatedAt": "2024-12-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "CSS 布局完全指南",
+      "summary": "从 Flexbox 到 Grid，掌握现代 CSS 布局技术",
+      "content": "# CSS 布局完全指南\n\n## Flexbox 基础\n\nFlexbox 是处理一维布局的强大工具。\n\n```css\n.container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 16px;\n}\n```\n\n## Grid 布局\n\nGrid 用于处理二维布局。\n\n```css\n.grid {\n  display: grid;\n  grid-template-columns: 1fr 1fr 1fr;\n  gap: 16px;\n}\n```\n",
+      "author": "刘佳欣",
+      "tags": [
+        "CSS",
+        "布局"
+      ],
+      "views": 89,
+      "createdAt": "2024-12-14T09:30:00Z",
+      "updatedAt": "2024-12-14T09:30:00Z"
+    },
+    {
+      "id": "7d1f",
+      "title": "测试发布",
+      "summary": "摘要",
+      "content": "内容",
+      "author": "测试",
+      "tags": [
+        "test"
+      ],
+      "createdAt": "2025-12-24T10:00:00Z",
+      "updatedAt": "2025-12-24T10:00:00Z"
+    },
+    {
+      "id": "d9a7",
+      "title": "测试发布",
+      "summary": "摘要",
+      "content": "内容",
+      "author": "测试",
+      "tags": [
+        "test"
+      ]
+    },
+    {
+      "id": "2d11",
+      "title": "测试发布文章",
+      "summary": "测试摘要",
+      "content": "测试内容",
+      "author": "测试用户",
+      "tags": [
+        "test"
+      ],
+      "createdAt": "2025-12-24T10:00:00Z",
+      "updatedAt": "2025-12-24T10:00:00Z",
+      "views": 0
+    },
+    {
+      "id": "3af1",
+      "title": "通过 API 测试的文章",
+      "summary": "这是一篇通过 curl 发布的测试文章",
+      "content": "# 测试内容\n\n这是文章的正文。\n\n## 代码示例\n\n```javascript\nconsole.log(\"Hello World\");\n```",
+      "author": "测试用户",
+      "tags": [
+        "测试",
+        "API"
+      ],
+      "createdAt": "2025-12-24T10:30:00Z",
+      "updatedAt": "2025-12-24T10:30:00Z",
+      "views": 0
+    },
+    {
+      "id": "3189",
+      "title": "js",
+      "summary": "hhh",
+      "content": "<p>ceshi</p>",
+      "author": "刘佳欣",
+      "tags": [],
+      "createdAt": "2025-12-24T14:15:37.192Z",
+      "updatedAt": "2025-12-24T14:15:37.192Z",
+      "views": 0
+    },
+    {
+      "id": "9c19",
+      "title": "js",
+      "summary": "DOM",
+      "content": "<p>HHH</p>",
+      "author": "刘佳欣",
+      "tags": [],
+      "createdAt": "2025-12-24T14:17:18.708Z",
+      "updatedAt": "2025-12-24T14:17:18.708Z",
+      "views": 0
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "articleId": "1",
+      "nickname": "小张",
+      "userId": "guest_abc123",
+      "content": "很棒的讲解！学到了很多",
+      "createdAt": "2024-12-15T11:00:00Z"
+    }
+  ]
+}

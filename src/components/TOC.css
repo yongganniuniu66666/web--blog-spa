@@ -1,0 +1,69 @@
+.toc {
+  background-color: var(--card-bg);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding:  16px;
+  margin:  16px 0 24px 0;
+  font-size: 14px;
+}
+
+.toc strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--primary);
+  font-size: 15px;
+}
+
+.toc ul {
+  list-style:  none;
+  margin: 0;
+  padding:  0;
+}
+
+.toc li {
+  margin:  6px 0;
+}
+
+.toc a {
+  color: var(--text-color);
+  text-decoration: none;
+  transition: all 0.2s;
+  display: block;
+  padding:  4px 0;
+}
+
+.toc a:hover {
+  color: var(--primary);
+  padding-left: 4px;
+}
+
+.toc-level-1 {
+  font-weight: 600;
+}
+
+.toc-level-2 {
+  font-weight: 500;
+}
+
+.toc-level-3 {
+  font-weight: 400;
+}
+
+.toc-level-4 {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .toc {
+    padding: 12px;
+  }
+
+  .toc strong {
+    font-size: 14px;
+  }
+
+  .toc a {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,38 @@
+.editor-wrapper {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--bg-color);
+  margin-bottom: 8px;
+}
+
+.editor-toolbar {
+  background-color: var(--card-bg);
+}
+
+/* 覆盖 wangEditor 默认样式 */
+.w-e-toolbar {
+  background-color: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.w-e-toolbar-item {
+  color: var(--text-color) !important;
+}
+
+.w-e-toolbar-item:hover {
+  background-color: var(--border-color) !important;
+}
+
+.w-e-textarea-text-area {
+  background-color:  var(--bg-color) !important;
+  color: var(--text-color) !important;
+}
+
+.w-e-text-container {
+  background-color: var(--bg-color) !important;
+}
+
+.w-e-text-placeholder {
+  color: var(--secondary-text) !important;
+}
